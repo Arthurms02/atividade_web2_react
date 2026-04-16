@@ -1,13 +1,21 @@
 import React from 'react';
-import TodoList from './components/TodoList';
+import GaleriaDeImagens from './components/GaleriaDeImagens';
+import Header from './components/Header';
 
-// Componente principal da aplicação.
-// Aqui poderíamos definir rotas ou layout principal.
+
+
 function App() {
   return (
-    <div style={{ padding: '2rem' }}>
-      <h1>Minha Lista de Tarefas 📝</h1>
-      <TodoList />
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans p-4 md:p-8">
+      <div className="max-w-4xl mx-auto">
+        <Header />
+        <div className="p-8 bg-white shadow-md rounded-lg">
+          <h1 className="text-2xl text-center font-regular text-indigo-600 mb-2">
+            Minha Lista de Imagens 📷
+          </h1>
+          <GaleriaDeImagens />
+        </div>
+      </div>
     </div>
   );
 }
